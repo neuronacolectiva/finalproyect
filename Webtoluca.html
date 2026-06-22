@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAAAST | Civic Awareness and Advocacy Association for a Safer Toluca</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f9ff;
+color:#333;
+}
+
+header{
+background:linear-gradient(rgba(8,35,85,.85),rgba(8,35,85,.85)),
+url("https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1400&q=80");
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:800px;
+margin:auto;
+}
+
+.hero a{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#2f80ed;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.3s;
+}
+
+.hero a:hover{
+background:#1c5db8;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#0a2a66;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:1.5rem;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+color:#0a2a66;
+margin-bottom:50px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#0a2a66;
+margin-bottom:15px;
+}
+
+.problem{
+background:#eaf2ff;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.stat{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.stat h2{
+font-size:2rem;
+color:#0a2a66;
+}
+
+.benefits{
+background:#0a2a66;
+color:white;
+}
+
+.benefits .section-title{
+color:white;
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.phase{
+background:white;
+color:#333;
+padding:25px;
+border-radius:15px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.contact{
+background:#eaf2ff;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+}
+
+button{
+padding:15px;
+background:#0a2a66;
+color:white;
+border:none;
+border-radius:10px;
+font-size:1rem;
+cursor:pointer;
+}
+
+footer{
+background:#061a42;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">CAAAST</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#problem">Problem</a></li>
+<li><a href="#activities">Activities</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<header>
+<div class="hero">
+<h1>CAAAST</h1>
+
+<p>
+Civic Awareness and Advocacy Association for a Safer Toluca
+</p>
+
+<p style="margin-top:20px;">
+Together for a Safer Toluca
+</p>
+
+<a href="#about">Learn More</a>
+</div>
+</header>
+
+<section id="about">
+
+<h2 class="section-title">Who We Are</h2>
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80">
+</div>
+
+<div>
+<p>
+CAAAST is a community initiative created by EBC students to raise awareness about crime and insecurity in Toluca.
+</p>
+
+<br>
+
+<p>
+Our association promotes civic participation, collaboration between citizens and authorities, and community engagement to help build safer neighborhoods and public spaces.
+</p>
+
+<br>
+
+<h3>Mission</h3>
+<p>
+Promote civic participation, social awareness and community collaboration to address crime and insecurity in Toluca.
+</p>
+
+<br>
+
+<h3>Vision</h3>
+<p>
+Create a safer and more connected community where citizens actively participate in improving public security.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="problem" class="problem">
+
+<h2 class="section-title">The Problem We Address</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;">
+Through a survey conducted among students and residents, crime and insecurity were identified as the community's biggest concern.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<h2>63.6%</h2>
+<p>Crime & Insecurity</p>
+</div>
+
+<div class="stat">
+<h2>45.5%</h2>
+<p>Water Shortage</p>
+</div>
+
+<div class="stat">
+<h2>45.5%</h2>
+<p>Pollution</p>
+</div>
+
+<div class="stat">
+<h2>27.3%</h2>
+<p>Traffic & Roads</p>
+</div>
+
+<div class="stat">
+<h2>27.3%</h2>
+<p>Garbage & Flooding</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="activities">
+
+<h2 class="section-title">Our Main Activities</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Website</h3>
+<p>Provide information, resources and community updates.</p>
+</div>
+
+<div class="card">
+<h3>Social Media</h3>
+<p>Share awareness campaigns and safety information.</p>
+</div>
+
+<div class="card">
+<h3>Workshops</h3>
+<p>Organize educational events and training sessions.</p>
+</div>
+
+<div class="card">
+<h3>Community Engagement</h3>
+<p>Encourage participation and collaboration among residents.</p>
+</div>
+
+<div class="card">
+<h3>Petitions</h3>
+<p>Collect signatures and present proposals to authorities.</p>
+</div>
+
+<div class="card">
+<h3>Incident Reports</h3>
+<p>Identify unsafe areas and community concerns.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="impact" class="benefits">
+
+<h2 class="section-title">Expected Impact</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Increase Awareness</h3>
+<p>Help citizens better understand local safety issues.</p>
+</div>
+
+<div class="card">
+<h3>Community Participation</h3>
+<p>Encourage residents to become active contributors.</p>
+</div>
+
+<div class="card">
+<h3>Support Authorities</h3>
+<p>Provide valuable information for decision-making.</p>
+</div>
+
+<div class="card">
+<h3>Safer Communities</h3>
+<p>Create stronger and safer neighborhoods in Toluca.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Implementation Plan</h2>
+
+<div class="timeline">
+
+<div class="phase">
+<h3>Phase 1</h3>
+<p>Survey analysis and project organization.</p>
+</div>
+
+<div class="phase">
+<h3>Phase 2</h3>
+<p>Launch website and social media campaigns.</p>
+</div>
+
+<div class="phase">
+<h3>Phase 3</h3>
+<p>Workshops, events and petition collection.</p>
+</div>
+
+<div class="phase">
+<h3>Phase 4</h3>
+<p>Present proposals and findings to authorities.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Community Safety Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>CAAAST</h3>
+
+<p>
+Civic Awareness and Advocacy Association for a Safer Toluca
+</p>
+
+<p style="margin-top:10px;">
+"Together for a Safer Toluca"
+</p>
+
+</footer>
+
+</body>
+</html>
+
